@@ -1,7 +1,25 @@
+**clone submodule**
+[how to git clone including submodules](http://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodules)
+With Version 1.9 of Git and later you can even download the submodules simultaneously
+```
+git clone --recursive -j8 git://github.com/foo/bar.git
+cd bar
+```
+With version 1.6.5 of Git and later, you can use:
+```
+git clone --recursive git://github.com/foo/bar.git
+cd bar
+```
+For already cloned repos, or older Git versions, just use:
+```
+git clone git://github.com/foo/bar.git
+cd bar
+git submodule update --init --recursive
+```
+
 **install**
 
 [download OSX latest git](http://git-scm.com/download/mac)
-
 
 **init**
 
