@@ -1,5 +1,7 @@
 **clone submodule**
+
 [how to git clone including submodules](http://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodules)
+
 With Version 1.9 of Git and later you can even download the submodules simultaneously
 ```
 git clone --recursive -j8 git://github.com/foo/bar.git
