@@ -209,6 +209,8 @@ grep -lr '<<<<<<<' .				  #output conflict files
 git checkout --ours PATH/FILE 			#solution is current branch 
 git checkout --theirs PATH/FILE 		#solution is others branch
 
+# combine upper commands into following commands
+
 grep -lr '<<<<<<<' . | xargs git checkout --ours
 grep -lr '<<<<<<<' . | xargs git checkout --theirs
 
