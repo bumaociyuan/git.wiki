@@ -1,3 +1,8 @@
+**ignore global**
+```
+$ git config --global core.excludesfile ~/.gitignore_global
+```
+
 **clone submodule**
 
 [how to git clone including submodules](http://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodules)
