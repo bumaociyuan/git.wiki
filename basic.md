@@ -1,3 +1,8 @@
+**git 中文乱码**
+```
+git config --global core.quotepath false
+```
+
 **ignore global**
 ```
 $ git config --global core.excludesfile ~/.gitignore_global
